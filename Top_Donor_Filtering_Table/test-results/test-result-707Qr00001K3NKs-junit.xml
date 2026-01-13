@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+    <testsuite name="force.apex" timestamp="2025-11-12T19:45:04.000Z" hostname="https://texasamfoundationandtheassociation.my.salesforce.com" tests="4" failures="0"  errors="0"  time="5.27">
+        <properties>
+            <property name="outcome" value="Successful"/>
+            <property name="testsRan" value="4"/>
+            <property name="passing" value="4"/>
+            <property name="failing" value="0"/>
+            <property name="skipped" value="0"/>
+            <property name="passRate" value="100%"/>
+            <property name="failRate" value="0%"/>
+            <property name="testStartTime" value="Wed Nov 12 2025 1:45:04 PM"/>
+            <property name="testSetupTimeInMs" value="0"/>
+            <property name="testExecutionTime" value="5.27 s"/>
+            <property name="testTotalTime" value="5.27 s"/>
+            <property name="commandTime" value="0.15 s"/>
+            <property name="hostname" value="https://texasamfoundationandtheassociation.my.salesforce.com"/>
+            <property name="orgId" value="00D4x0000018K7CEAU"/>
+            <property name="username" value="mjackman@txamfoundation.com"/>
+            <property name="testRunId" value="707Qr00001K3NKs"/>
+            <property name="userId" value="0054x00000775AbAAI"/>
+        </properties>
+        <testcase name="calling" classname="testBioData" time="2.90">
+        </testcase>
+        <testcase name="finaltesty" classname="testBioData" time="0.73">
+        </testcase>
+        <testcase name="looping" classname="testBioData" time="1.00">
+        </testcase>
+        <testcase name="testGetBioData" classname="testBioData" time="0.64">
+        </testcase>
+    </testsuite>
+</testsuites>

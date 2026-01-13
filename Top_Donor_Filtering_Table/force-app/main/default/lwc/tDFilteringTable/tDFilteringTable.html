@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title = "Top Donors Bio Info" icon-name = "custome:custom63">
+
+        <lightning-datatable
+        key-field="top_parent"
+        data = {outputData}
+        columns = {columns}
+        hide-checkbox-column="true"
+        show-row-number-column="true"
+        sorted-by = "total">
+    </lightning-datatable>
+    </lightning-card>
+</template>

@@ -1,0 +1,90 @@
+{
+  "status": 0,
+  "result": {
+    "summary": {
+      "failRate": "0%",
+      "failing": 0,
+      "hostname": "https://texasamfoundationandtheassociation.my.salesforce.com",
+      "orgId": "00D4x0000018K7CEAU",
+      "outcome": "Passed",
+      "passRate": "100%",
+      "passing": 4,
+      "skipped": 0,
+      "testRunId": "707Qr00001K3wlr",
+      "testStartTime": "2025-11-12T19:55:58.000Z",
+      "testsRan": 4,
+      "userId": "0054x00000775AbAAI",
+      "username": "mjackman@txamfoundation.com",
+      "commandTime": "142 ms",
+      "testExecutionTime": "8033 ms",
+      "testTotalTime": "8033 ms"
+    },
+    "tests": [
+      {
+        "Id": "07MQr000003Yvq9MAC",
+        "QueueItemId": "709Qr00000D1tiwIAB",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707Qr00001K3wlrIAB",
+        "MethodName": "calling",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pQr000003woAoIAI",
+          "Name": "testBioData",
+          "NamespacePrefix": null
+        },
+        "RunTime": 5274,
+        "FullName": "testBioData.calling"
+      },
+      {
+        "Id": "07MQr000003YvqAMAS",
+        "QueueItemId": "709Qr00000D1tiwIAB",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707Qr00001K3wlrIAB",
+        "MethodName": "finaltesty",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pQr000003woAoIAI",
+          "Name": "testBioData",
+          "NamespacePrefix": null
+        },
+        "RunTime": 935,
+        "FullName": "testBioData.finaltesty"
+      },
+      {
+        "Id": "07MQr000003YvqBMAS",
+        "QueueItemId": "709Qr00000D1tiwIAB",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707Qr00001K3wlrIAB",
+        "MethodName": "looping",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pQr000003woAoIAI",
+          "Name": "testBioData",
+          "NamespacePrefix": null
+        },
+        "RunTime": 998,
+        "FullName": "testBioData.looping"
+      },
+      {
+        "Id": "07MQr000003YvqCMAS",
+        "QueueItemId": "709Qr00000D1tiwIAB",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707Qr00001K3wlrIAB",
+        "MethodName": "testGetBioData",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pQr000003woAoIAI",
+          "Name": "testBioData",
+          "NamespacePrefix": null
+        },
+        "RunTime": 826,
+        "FullName": "testBioData.testGetBioData"
+      }
+    ]
+  },
+  "warnings": []
+}

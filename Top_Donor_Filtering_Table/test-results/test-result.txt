@@ -1,0 +1,25 @@
+=== Test Results
+TEST NAME                   OUTCOME  MESSAGE  RUNTIME (MS)
+──────────────────────────  ───────  ───────  ────────────
+testBioData.calling         Pass              2903        
+testBioData.finaltesty      Pass              726         
+testBioData.looping         Pass              997         
+testBioData.testGetBioData  Pass              642         
+
+
+
+
+=== Test Summary
+NAME                 VALUE                      
+───────────────────  ───────────────────────────
+Outcome              Passed                     
+Tests Ran            4                          
+Pass Rate            100%                       
+Fail Rate            0%                         
+Skip Rate            0%                         
+Test Run Id          707Qr00001K3NKs            
+Test Setup Time      0 ms                       
+Test Execution Time  5268 ms                    
+Test Total Time      5268 ms                    
+Org Id               00D4x0000018K7CEAU         
+Username             mjackman@txamfoundation.com
